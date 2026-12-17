@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Valatine",
+  "description": "Gökteki uçan tekneden türbülansla düşüp hafızasını kaybeden Valatine\u0027in gizemli ada ve kısmen açık dünya macerası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
